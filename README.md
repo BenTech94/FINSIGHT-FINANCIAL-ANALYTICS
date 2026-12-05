@@ -35,17 +35,18 @@ Management reported significant revenue growth but continued pressure on profit 
 ### Executive View
 This provides a financial performance overview through KPI cards, Revenue trends, Profitability Breakdown and revenue by each department
 
-![Dashboard overview](performance-analysis.png)
+![Executive overview](executive-overview.png)
 
 ### Profit & Loss Statement
 
- ![Profit and loss](dashboard-overview.png) 
+ ![Profit and loss](profit-and-loss.png) 
 ### Expense Analysis
 
- ![Expense Analysis](profit-and-loss.png) 
+ ![Expense Analysis](expense-analysis.png) 
 ### Profitability Analysis
 
- ![Performance Analysis](expense-analysis.png)
+ ![Profitability Analysis](profitability-analysis.png)
+
  
 
 ## Key Financial Findings
