@@ -32,12 +32,16 @@ Management reported significant revenue growth but continued pressure on profit 
 - Dashboard screenshots
 
 ## Dashboard Preview
+### Executive View
+![Dashboard overview](performance-analysis.png)
 
-![Dashboard overview](images/dashboard-overview.png)
-
-| Profit & Loss | Expense analysis | Performance analysis |
-|---|---|---|
-| ![Profit and loss](images/profit-and-loss.png) | ![Expense analysis](images/expense-analysis.png) | ![Performance analysis](images/performance-analysis.png) |
+### Profit & Loss Analysis
+ ![Profit and loss](dashboard-overview.png) 
+### Expense Analysis
+ ![Expense Analysis](profit-and-loss.png) 
+### Profitability Analysis
+ ![Performance Analysis](expense-analysis.png)
+ 
 
 ## Key Financial Findings
 
