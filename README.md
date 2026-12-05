@@ -42,10 +42,10 @@ This provides a financial performance overview through KPI cards, Revenue trends
  ![Profit and loss](profit-and-loss.png) 
 ### Expense Analysis
 
- ![Expense Analysis](expense-analysis.png) 
+ ![Expense Analysis](Expense-Analysis.png) 
 ### Profitability Analysis
 
- ![Profitability Analysis](profitability-analysis.png)
+ ![Profitability Analysis](profitability-Analysis.png)
 
  
 
