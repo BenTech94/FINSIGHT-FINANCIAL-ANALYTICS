@@ -33,13 +33,18 @@ Management reported significant revenue growth but continued pressure on profit 
 
 ## Dashboard Preview
 ### Executive View
+This provides a financial performance overview through KPI cards, Revenue trends, Profitability Breakdown and revenue by each department
+
 ![Dashboard overview](performance-analysis.png)
 
-### Profit & Loss Analysis
+### Profit & Loss Statement
+
  ![Profit and loss](dashboard-overview.png) 
 ### Expense Analysis
+
  ![Expense Analysis](profit-and-loss.png) 
 ### Profitability Analysis
+
  ![Performance Analysis](expense-analysis.png)
  
 
@@ -60,24 +65,24 @@ Management reported significant revenue growth but continued pressure on profit 
 **Key observations**
 
 - Revenue growth did not translate into healthy profitability.
+- Revenue increased by approximately 52.63%
 - The reported operating expense level is substantial relative to gross profit.
-- Negative profit before tax indicates a need for closer cost and margin monitoring.
+- Negative profit before tax increased between 2024 and 2025
 
 **Recommendations**
 
 1. Review major operating expense accounts and investigate material increases.
 2. Compare branch and department cost performance to identify efficiency opportunities.
-3. Monitor revenue, gross margin, operating expenses and profit together in monthly management reviews.
+3. Monitor revenue, gross margin, operating expenses and profit during monthly management reviews.
 
-## Skills Demonstrated
+## Project Skills Demonstrated
 
 - Financial statement and Profit & Loss analysis
 - KPI definition and financial performance measurement
 - Data cleaning and transformation
 - Star-schema data modelling
-- DAX measure development and time-based analysis
+- DAX Calculation and Financial  measure development 
 - Interactive dashboard design and data visualisation
-- Expense and profitability analysis
 - Business insight communication and recommendation development
 
 ## Conclusion
